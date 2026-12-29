@@ -1,15 +1,14 @@
 # TapTap 小游戏实战技能
 
-用中文从手上的证据继续做游戏。适合 TapTap 小游戏，重点是 Cocos 导出 H5。微信包、原生 APK、境外合规需另查。技能提供预检与操作指引，不附游戏资源或账号工具。
+用中文把一个玩法做成能在 TapTap 上玩的小游戏。从一句想法启动开发，也能接着现有项目做自测、审核、上线和推广，或只处理眼前的一项。覆盖独立 H5、引擎小游戏包等分支。微信包、原生 APK 和境外要求另行核实。
 
 ## 安装与调用
 
-解压或下载仓库。将整个 [taptap-minigame](skills/taptap-minigame/SKILL.md) 文件夹（含 references）复制到 Codex 技能目录，例如 ~/.codex/skills/ 下。同名目录先比对。重开会话，输入下列任一请求。其他助手可直接读取入口和相对链接。无需安装脚本。
+下载或解压仓库，将整个 [taptap-minigame](skills/taptap-minigame/SKILL.md) 文件夹连同提到的参考文件复制到 Codex 的用户级技能目录，例如 `~/.codex/skills/`。已有同名技能先比较内容、保护本地更改，再更新同一份。重开会话后可以自然描述需求，也可以显式调用。其他助手可直接读取入口和相对链接。无需安装脚本。
 
-- $taptap-minigame 只有游戏 ID 和开发包扫码记录，大陆 H5，未上线。能提审吗？
-- $taptap-minigame 模拟一次完播两次关闭，每次奖励 50，列钱包与声音结果。
-- $taptap-minigame 给这两张截图做[逐字对照](skills/taptap-minigame/references/names.md)，仅起草手记。
+- 我想在 TapTap 做一个下雨接水滴的竖屏小游戏，先帮我把第一局做出来。
+- $taptap-minigame 我已有独立 H5 包，只想上传拿开发自测二维码。
+- $taptap-minigame 收到上线短信，版本页还显示待发布，帮我核一下。
+- $taptap-minigame 这两张实机截图里的道具是否同一个？先写手记草稿。
 
-第一题示例输出：已知有 ID 与测试入口。缺同版本解析记录、双端实测、商店资料审核状态和当前资质回执。先核对后台绑定版本及前置备案卡，再按可提交项分开处理。未确认可发布，未提交。
-
-[官方依据和核实日期](skills/taptap-minigame/references/sources.md) · [公开案例《泡芙圈圈夜市》](https://www.taptap.cn/app/1059235)。案例展示具体做法，不能证明其他项目享有同等资格。
+[项目续做卡与短对话](skills/taptap-minigame/references/handoff.md) · [官方查证入口](skills/taptap-minigame/references/sources.md)
